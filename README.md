@@ -16,8 +16,8 @@
 
 ![GitHub License](https://img.shields.io/github/license/amanako/amanako?style=plastic)
 
-> All of actively maintained work can be found [here](https://codeberg.org/amanako).<br>
-> Github is used mainly when necessary (contributions to popular repositories maintained on Github and similar).
+> All of actively maintained work can be found on [Codeberg](https://codeberg.org/amanako) and [personal Forgejo instance](https://git.karatabi.org/amanako).<br>
+> Github is used mainly for contributions and discussions.
 
 ## Tech Stack
 
