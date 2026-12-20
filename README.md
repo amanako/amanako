@@ -6,8 +6,8 @@
                 alt="Typing SVG" />
         </a>
     </td>
-    <td bgcolor="#b6b789" valign="middle" align="center">
-        <img src="assets/nameplate.svg" alt="天眼(あまなこ)" width="215">
+    <td bgcolor="#3b2e45" valign="middle" align="center">
+        <img src="assets/nameplate.svg" alt="天眼(あまなこ)" width="311">
     </td>
   </tr>
 </table>
