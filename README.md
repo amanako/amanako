@@ -1,16 +1,7 @@
-<table align="center">
-  <tr>
-    <td valign="middle" align="center">
-        <a href="https://git.io/typing-svg">
-            <img src="https://readme-typing-svg.demolab.com?font=Victor+Mono&size=25&duration=3500&pause=1000&color=D4BE98&background=32302F00&center=true&vCenter=true&width=435&lines=Greetings.;Welcome+to+my+profile.;Thanks+for+stopping+by."
-                alt="Typing SVG" />
-        </a>
-    </td>
-    <td bgcolor="#3b2e45" valign="middle" align="center">
-        <img src="assets/nameplate.svg" alt="天眼(あまなこ)" width="311">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Victor+Mono&size=25&duration=3500&pause=1000&color=D4BE98&background=32302F00&center=true&vCenter=true&width=435&height=352&lines=Greetings.;Welcome+to+my+profile.;Thanks+for+stopping+by." alt="Typing SVG" height="352"></a>
+  <img src="assets/nameplate.svg" alt="天眼(あまなこ)" width="311" height="352">
+</p>
 
 <hr>
 
